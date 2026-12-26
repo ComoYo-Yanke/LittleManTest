@@ -1,0 +1,12 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# 本地开发/构建产物
+.claude/
+*.exe
+*.pck
+bin/
+obj/
+__pycache__/
+*.log
